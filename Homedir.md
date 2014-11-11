@@ -1,6 +1,6 @@
 # Installing prerequisites into your home directory #
 
-The following step is only required once for each uesr.
+The following step is only required once for each user and only if LD_LIBRARY_PATH does not already include $HOME/lib.
 Tell the dynamic loader to search for libraries also in your home directory:
 
     echo "export LD_LIBRARY_PATH=$HOME/lib:$LD_LIBRARY_PATH" >> $HOME/.bashrc

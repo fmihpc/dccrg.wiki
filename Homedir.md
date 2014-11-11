@@ -35,7 +35,7 @@ Clean up:
 
 ## boost
 
-    cd boost_1_55_0
+    cd boost_1_57_0
 
 Build the configuration/installation program:
 
@@ -43,7 +43,7 @@ Build the configuration/installation program:
 
 Include support for mpi:
 
-    echo "using mpi ;" >> ./tools/build/v2/user-config.jam
+    echo "using mpi ;" >> ./tools/build/src/user-config.jam
 
 Configure and build:
 
@@ -56,4 +56,4 @@ Install:
 Clean up:
 
     cd ..
-    rm -rf boost_1_55_0
+    rm -rf boost_1_57_0

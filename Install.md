@@ -20,12 +20,12 @@ Starting from your home directory:
 Download the required tarballs:
 
     wget http://www.cs.sandia.gov/~kddevin/Zoltan_Distributions/zoltan_distrib_v3.8.tar.gz
-    wget http://freefr.dl.sourceforge.net/project/boost/boost/1.55.0/boost_1_55_0.tar.bz2
+    wget http://freefr.dl.sourceforge.net/project/boost/boost/1.57.0/boost_1_57_0.tar.bz2
 
 Uncompress:
 
     tar xf zoltan_distrib_v3.8.tar.gz 2> /dev/null
-    tar xf boost_1_55_0.tar.bz2
+    tar xf boost_1_57_0.tar.bz2
 
 From this point on the installation depends heavily on the machine environment, links to older instructions are on the gitorious [page](https://gitorious.org/dccrg/pages/Install):
 

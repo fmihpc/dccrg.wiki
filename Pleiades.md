@@ -2,10 +2,10 @@
 
 Use SGI's MPI implementation:
 
-    module load mpi-sgi/mpt.2.11r13
+    module load mpi-sgi/mpt.2.12r26
 
-# GCC-4.9.1
-    module load gcc/4.9.1
+# GCC-5.3.0
+    module load gcc5
 
 ## Zoltan
 Starting from the directory where the tarballs were uncompressed:
@@ -19,7 +19,7 @@ Compile zoltan in a separate directory:
 
 Prepare zoltan for compilation:
 
-    ../Zoltan_v3.8/configure --prefix=$HOME/libraries/gcc/4.9.1/mpi-sgi/2.11r13/zoltan/3.8 --enable-mpi --with-mpi-compilers --with-gnumake --with-id-type=ullong 
+    ../Zoltan_v3.83/configure --prefix=$HOME/libraries/zoltan/3.83/gcc/5.3.0/mpi-sgi/2.12r26 --enable-mpi --with-mpi-compilers --with-gnumake --with-id-type=ullong
 
 Compile:
 
@@ -32,11 +32,11 @@ Install:
 Clean up:
 
     cd ..
-    rm -rf zoltan-build Zoltan_v3.8
+    rm -rf zoltan-build Zoltan_v3.83
 
 ## boost
 
-    cd boost_1_57_0
+    cd boost_1_61_0
 
 Build the configuration/installation program:
 
@@ -44,7 +44,7 @@ Build the configuration/installation program:
 
 Include support for mpi:
 
-    echo "using mpi : : <find-shared-library>mpi ;" >> ./tools/build/src/user-config.jam
+    echo "using mpi : mpicxx : <find-shared-library> ;" >> ./tools/build/src/user-config.jam
 
 Configure and build:
 
@@ -52,16 +52,16 @@ Configure and build:
 
 Install:
 
-    ./b2 install --prefix=$HOME/libraries/gcc/4.9.1/mpi-sgi/2.11r13/boost/1.57.0  -j 8
+    ./b2 install --prefix=$HOME/libraries/boost/1.61.0/gcc/5.3.0/mpi-sgi/2.12r26 -j 8
 
 Clean up:
 
     cd ..
-    rm -rf boost_1_57_0
+    rm -rf boost_1_61_0
 
-# Intel 2015.0.090
+# Intel 2016.2.181
 
-    module load comp-intel/2015.0.090
+    module load comp-intel/2016.2.181
 
 ## Zoltan
 Starting from the directory where the tarballs were uncompressed:
@@ -75,7 +75,7 @@ Compile zoltan in a separate directory:
 
 Prepare zoltan for compilation:
 
-    ../Zoltan_v3.8/configure --prefix=$HOME/libraries/intel/2015.0.090/mpi-sgi/2.11r13/zoltan/3.8 --enable-mpi --with-mpi-compilers --with-gnumake --with-id-type=ullong 
+    ../Zoltan_v3.83/configure --prefix=$HOME/libraries/zoltan/3.83/intel/2016.2.181/mpi-sgi/2.12r26 --enable-mpi --with-mpi-compilers --with-gnumake --with-id-type=ullong
 
 Compile:
 
@@ -88,11 +88,11 @@ Install:
 Clean up:
 
     cd ..
-    rm -rf zoltan-build Zoltan_v3.8
+    rm -rf zoltan-build Zoltan_v3.83
 
 ## boost
 
-    cd boost_1_57_0
+    cd boost_1_61_0
 
 Build the configuration/installation program:
 
@@ -100,7 +100,7 @@ Build the configuration/installation program:
 
 Include support for mpi:
 
-    echo "using mpi : : <find-shared-library>mpi ;" >> ./tools/build/src/user-config.jam
+    echo "using mpi : mpicxx : <find-shared-library> ;" >> ./tools/build/src/user-config.jam
 
 Configure and build:
 
@@ -108,9 +108,9 @@ Configure and build:
 
 Install:
 
-    ./b2 toolset=intel install --prefix=$HOME/libraries/intel/2015.0.090/mpi-sgi/2.11r13/boost/1.57.0  -j 8
+    ./b2 toolset=intel install --prefix=$HOME/libraries/boost/1.61.0/intel/2016.2.181/mpi-sgi/2.12r26 -j 8
 
 Clean up:
 
     cd ..
-    rm -rf boost_1_57_0
+    rm -rf boost_1_61_0

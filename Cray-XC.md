@@ -38,10 +38,10 @@ Build the configuration/installation program:
 
     ./bootstrap.sh
 
-Include support for mpi:
+Use the CC compiler, include support for mpi and prevent autodetection:
 
     echo "using gcc : 7.1.0 : CC ;" >> ./tools/build/src/user-config.jam
-    echo "using mpi : CC ;" >> ./tools/build/src/user-config.jam
+    echo "using mpi : CC : <define> ;" >> ./tools/build/src/user-config.jam
 
 Configure and build:
 

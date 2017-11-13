@@ -15,7 +15,7 @@ Compile zoltan in a separate directory:
 
 Prepare zoltan for compilation:
 
-    ../Zoltan_v3.83/configure --prefix=... --enable-mpi --with-mpi-compilers --with-gnumake --with-id-type=ullong
+    CC=cc CXX=CC FC=ftn ../Zoltan_v3.83/configure --prefix=... --enable-mpi --with-mpi-compilers --with-gnumake --with-id-type=ullong
 
 Compile:
 

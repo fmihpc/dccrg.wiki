@@ -35,7 +35,7 @@ Clean up:
 
 ## boost
 
-    cd boost_1_57_0
+    cd boost_1_61_0
 
 Build the configuration/installation program:
 

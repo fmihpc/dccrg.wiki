@@ -56,4 +56,4 @@ Install:
 Clean up:
 
     cd ..
-    rm -rf boost_1_57_0
+    rm -rf boost_1_61_0

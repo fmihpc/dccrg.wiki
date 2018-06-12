@@ -5,5 +5,5 @@
 ## Users of DCCRG
 
 * Parallel version of [GUMICS](http://gumics.fmi.fi/) which is under development. The serial version is described by [this paper](http://dx.doi.org/10.1016/j.jastp.2012.03.006)
-* [Vlasiator](http://vlasiator.fmi.fi/)
-* [PAMHD](https://github.com/nasailja/pamhd)
+* [Vlasiator](http://www.physics.helsinki.fi/vlasiator)
+* [PAMHD](https://github.com/iljah/pamhd)

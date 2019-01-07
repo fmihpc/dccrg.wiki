@@ -32,4 +32,5 @@ From this point on the installation depends heavily on the machine environment, 
 ## Machine specific instructions
 
 * [[Homedir]]: install everything into your home directory on a Linux machine or similar
-* [[Pleiades]]: Installation instructions for NASA's [Pleiades](http://www.nas.nasa.gov/hecc/resources/pleiades.html)
+* [[Cray-XC]]: installation instruction for Cray XC system
+* [[Pleiades]]: installation instructions for NASA's [Pleiades](http://www.nas.nasa.gov/hecc/resources/pleiades.html)

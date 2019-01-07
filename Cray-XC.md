@@ -41,7 +41,7 @@ Build the configuration/installation program:
 Use the CC compiler, include support for mpi and prevent autodetection:
 
     echo "using gcc : 7.1.0 : CC ;" >> ./tools/build/src/user-config.jam
-    echo "using mpi : CC : <define> ;" >> ./tools/build/src/user-config.jam
+    echo "using mpi : CC : <define>B2MPIJUSTUSECC ;" >> ./tools/build/src/user-config.jam
 
 Configure and build:
 

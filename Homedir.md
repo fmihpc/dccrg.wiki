@@ -31,11 +31,11 @@ Install:
 Clean up:
 
     cd ..
-    rm -rf zoltan-build Zoltan_v3.8
+    rm -rf zoltan-build Zoltan_v3.83
 
 ## boost
 
-    cd boost_1_61_0
+    cd boost_1_69_0
 
 Build the configuration/installation program:
 
@@ -56,4 +56,4 @@ Install:
 Clean up:
 
     cd ..
-    rm -rf boost_1_61_0
+    rm -rf boost_1_69_0

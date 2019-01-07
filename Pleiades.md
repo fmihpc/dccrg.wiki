@@ -36,7 +36,7 @@ Clean up:
 
 ## boost
 
-    cd boost_1_61_0
+    cd boost_1_69_0
 
 Build the configuration/installation program:
 
@@ -52,12 +52,12 @@ Configure and build:
 
 Install:
 
-    ./b2 install --prefix=$HOME/libraries/boost/1.61.0/gcc/5.3.0/mpi-sgi/2.12r26 -j 8
+    ./b2 install --prefix=$HOME/libraries/boost/1.69.0/gcc/5.3.0/mpi-sgi/2.12r26 -j 8
 
 Clean up:
 
     cd ..
-    rm -rf boost_1_61_0
+    rm -rf boost_1_69_0
 
 # Intel 2016.2.181
 
@@ -92,7 +92,7 @@ Clean up:
 
 ## boost
 
-    cd boost_1_61_0
+    cd boost_1_69_0
 
 Build the configuration/installation program:
 
@@ -108,9 +108,9 @@ Configure and build:
 
 Install:
 
-    ./b2 toolset=intel install --prefix=$HOME/libraries/boost/1.61.0/intel/2016.2.181/mpi-sgi/2.12r26 -j 8
+    ./b2 toolset=intel install --prefix=$HOME/libraries/boost/1.69.0/intel/2016.2.181/mpi-sgi/2.12r26 -j 8
 
 Clean up:
 
     cd ..
-    rm -rf boost_1_61_0
+    rm -rf boost_1_69_0

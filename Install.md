@@ -27,7 +27,7 @@ Uncompress:
     tar xf zoltan_distrib_v3.83.tar.gz 2> /dev/null
     tar xf boost_1_69_0.tar.bz2
 
-From this point on the installation depends heavily on the machine environment, links to older instructions are on the gitorious [page](https://gitorious.org/dccrg/pages/Install):
+From this point on the installation depends heavily on the machine environment:
 
 ## Machine specific instructions
 

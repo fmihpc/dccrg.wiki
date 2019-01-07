@@ -32,7 +32,7 @@ Clean up:
 
 ## boost
 
-    cd boost_1_65_1
+    cd boost_1_69_0
 
 Build the configuration/installation program:
 
@@ -54,4 +54,4 @@ Install:
 Clean up:
 
     cd ..
-    rm -rf boost_1_65_1
+    rm -rf boost_1_69_0

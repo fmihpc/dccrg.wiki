@@ -19,7 +19,7 @@ Starting from your home directory:
 
 Download the required tarballs:
 
-    wget http://cs.sandia.gov/Zoltan/Zoltan_Distributions/zoltan_distrib_v3.83.tar.gz
+    wget https://github.com/sandialabs/Zoltan/archive/refs/tags/v3.90.tar.gz
     wget http://freefr.dl.sourceforge.net/project/boost/boost/1.69.0/boost_1_69_0.tar.bz2
 
 Uncompress:

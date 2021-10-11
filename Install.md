@@ -24,7 +24,7 @@ Download the required tarballs:
 
 Uncompress:
 
-    tar xf zoltan_distrib_v3.83.tar.gz 2> /dev/null
+    tar xf v3.90.tar.gz 2> /dev/null
     tar xf boost_1_69_0.tar.bz2
 
 From this point on the installation depends heavily on the machine environment:
